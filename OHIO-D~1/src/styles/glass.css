@@ -1,0 +1,32 @@
+/* Glassmorphism primitives shared by the sidebar and tooltip. */
+@layer components {
+  .glass {
+    background: rgba(var(--surface-overlay), 0.72);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid rgba(var(--surface-border), 0.9);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.06),
+      0 14px 30px -16px rgba(2, 6, 23, 0.45),
+      0 4px 10px -4px rgba(2, 6, 23, 0.25);
+  }
+
+  .glass-deep {
+    background: rgba(var(--surface-overlay), 0.86);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid rgba(var(--surface-border), 0.9);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.08),
+      0 24px 60px -20px rgba(2, 6, 23, 0.55),
+      0 8px 20px -8px rgba(2, 6, 23, 0.35);
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-surface-border bg-surface-raised/60 px-2.5 py-1 text-xs font-medium text-ink-muted;
+  }
+
+  .chip-active {
+    @apply border-accent-500/60 bg-accent-500/15 text-accent-700 dark:text-accent-200;
+  }
+}

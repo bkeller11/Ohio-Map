@@ -1,0 +1,48 @@
+{
+  "name": "ohio-demographic-intelligence",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Enterprise-grade interactive demographic intelligence platform for the state of Ohio.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "data:tiger": "node scripts/fetch-tiger.mjs",
+    "data:acs": "node scripts/fetch-acs.mjs",
+    "data:build": "node scripts/build-zctas.mjs",
+    "data:all": "npm run data:tiger && npm run data:acs && npm run data:build"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.51.0",
+    "@turf/turf": "^7.0.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.3.2",
+    "lucide-react": "^0.412.0",
+    "mapbox-gl": "^3.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/mapbox-gl": "^3.4.0",
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.7",
+    "mapshaper": "^0.6.95",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.6",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.4"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
